@@ -77,6 +77,7 @@ Earthquakes, Earth's structure, and related methodology.
 - [HypoDD](https://www.ldeo.columbia.edu/~felixw/hypoDD.html) - Double-difference earthquake location algorithm ![fortran](assets/fortran.png)
 - [Simul2023](https://zenodo.org/records/10695070) - Inversion of earthquake data for 3-D velocity and hypocenters or 3-D Q. ![fortran](assets/fortran.png)
 - [VELEST](https://seg.ethz.ch/software/velest.html) & [PyVelest](https://github.com/saeedsltm/PyVelest) - Simultaneous inversion of earthquake hypocenters and a minimum 1D velocity model. ![fortran](assets/fortran.png) ![python](assets/python.png)
+- [QuakeStop](https://github.com/1fakhri/quakestop) - Earthquake early-warning safe-stop prototype for a metro line: STA/LTA triggers and a 2-of-3 station vote, validated on 73 replayed SCEDC/NCEDC/GEOFON events. ![c](assets/c.png)
 
 ## Educational resources
 
